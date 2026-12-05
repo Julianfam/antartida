@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>/* idioma antes del primer pintado */(function(){var l;try{l=new URLSearchParams(location.search).get("lang");if(l!=="en"&&l!=="es")l=localStorage.getItem("mm_lang")||localStorage.getItem("antartida_lang");}catch(e){}window.__mmLang=l==="es"?"es":"en";document.documentElement.lang=window.__mmLang;})();</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#06142a">
+<meta name="description" content="Free educational 3D game: Antarctica with emperor and Adélie penguins, seals, orcas, whales and krill (EN/ES).">
+<title>Antarctica — an ice island holding the whole Southern Ocean</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Antarctica / Antártida — Tiny Worlds · Micro Mundos">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="view"></div><div id="fade"></div><div id="tags"></div>
+<div id="ui">
+  <div id="zTop"><div id="banner"><b>🐧 <span data-t="sp_title">Antártida</span></b><div id="bState"></div><div class="loc"><span id="where"></span></div></div>
+    <div class="chips"><span><i>🧊</i><span data-t="s_ice"></span><span class="bar"><i id="vIce"></i></span></span><span><i>🌡️</i><span data-t="s_temp"></span> <b id="vTemp">—</b></span>
+      <span><i>🐻‍❄️</i><span data-t="s_bear"></span><span class="bar"><i id="vBear"></i></span></span><span><i>🦐</i><span data-t="s_food"></span><span class="bar"><i id="vFood"></i></span></span></div>
+    <div id="toast"></div></div>
+  <div id="zMap"><button id="aMore" data-tt="m_info">⋯</button></div>
+  <div id="fact" class="card"><b data-t="fact"></b> <span id="factTxt"></span></div>
+  <div id="sub"></div>
+  <div id="bar">
+    <button id="aWarm" data-tt="t_warm"><i>🌡️</i><span data-t="a_warm"></span></button>
+    <button id="aAurora" data-tt="t_aurora"><i>🌌</i><span data-t="a_aurora"></span></button>
+    <button id="aSeason" data-tt="t_season"><i>☀️</i><span data-t="a_season"></span></button>
+    <button id="aDive" data-tt="t_dive"><i>🤿</i><span data-t="a_dive"></span></button>
+    <button id="aWeb" data-tt="t_web"><i>🕸️</i><span data-t="a_web"></span></button>
+    <div id="camSeg" data-tt="t_cam"><button data-c="free" data-t="cam_free"></button><button data-c="auto" data-t="cam_auto"></button><button data-c="tour" data-t="cam_tour"></button></div>
+  </div>
+</div>
+<div id="menu"><div class="mcard">
+  <button id="mVoice" data-t="m_voice"></button><button id="mSubs" data-t="m_subs"></button><button id="mFull" data-t="m_full"></button>
+  <button id="mHow" data-t="m_how"></button><button id="mInfo" data-t="m_info"></button><button id="mLang" data-t="m_lang"></button>
+</div></div>
+<div id="intro" class="modal"><div class="mc"><div id="introDots"></div><h2 id="introT"></h2><p id="introP"></p><div class="row"><button id="introSkip" class="ghost" data-t="skip"></button><button id="introNext" data-t="next"></button></div></div></div>
+<div id="about" class="modal hidden"><div class="mc"><h2 data-t="brand">Micro Mundos</h2><p id="abP"></p><div class="row"><button id="abOk" data-t="ok"></button></div></div></div>
+<div id="loading" data-t="loading">Congelando el océano…</div>
+<script>if(window.__mmLang==='en')document.getElementById('loading').textContent='Freezing the ocean…';</script>
+<script src="audio/manifest.js"></script>
+<script src="audio/en/manifest.js"></script>
+<script src="models.js"></script>
+<script src="app.js"></script>
+<script src="hubnav.js" data-mount="#zMap"></script>
+</body>
+</html>
